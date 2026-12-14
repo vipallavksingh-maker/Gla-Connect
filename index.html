@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GLA Connect</title>
+<meta name="claude:search" content="GLA Connect is a college friend-making page with an animated cartoon banner, bouncy headlines and topic chat rooms. Students pick a nickname, join a room and send messages in a Discord-style layout.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="banner"><img src="Connect.jpeg" alt="GLA Connect. Make new friends at GLA and start talking."><a href="#join" aria-label="Join now"></a></div></header>
+<main>
+<h2 id="join" aria-label="Find your people">Find y<span class="o"></span>ur<br>pe<span class="o t"></span>ple</h2>
+<div class="rooms" id="rooms"></div>
+<h2 aria-label="Start talking">Start<br>t<span class="o y"></span>lking</h2>
+<div id="chat"><nav id="nav" aria-label="Chat rooms"></nav>
+<section class="mid"><h3 id="title"></h3><div id="log" aria-live="polite"></div>
+<form id="f"><input id="nick" maxlength="20" placeholder="Your nickname" aria-label="Your nickname" required><input id="text" maxlength="300" placeholder="Say hi" aria-label="Message" autocomplete="off" required><button>Send</button></form></section>
+<aside><b>Talking here</b><div id="people"></div></aside></div>
+<p id="status">Connecting…</p>
+<p>Stay safe: don’t post your phone number, hostel room or passwords. Be kind.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
